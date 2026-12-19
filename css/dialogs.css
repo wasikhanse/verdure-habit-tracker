@@ -1,0 +1,100 @@
+dialog {
+  width: min(420px, 94vw);
+  border: 0;
+  border-radius: 22px;
+  padding: 25px;
+  color: inherit;
+}
+dialog::backdrop {
+  background: #15312455;
+}
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  padding: 11px;
+  border: 1px solid #ccd6cb;
+  border-radius: 9px;
+  background: white;
+  width: 100%;
+  margin-top: 6px;
+}
+label {
+  display: block;
+  margin: 14px 0;
+  font-weight: 500;
+  font-size: 14px;
+}
+.danger {
+  color: #a23931;
+}
+dialog {
+  overflow-wrap: anywhere;
+}
+.form-sec-title,
+.char-ct,
+.f-hint {
+  font-size: 13px;
+  color: #647669;
+  margin: 6px 0;
+}
+.form-sec-title {
+  margin-top: 20px;
+  font-weight: bold;
+}
+.field {
+  margin: 10px 0;
+}
+.f-label {
+  margin: 0;
+}
+.colors,
+.history {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+.col-opt {
+  position: relative;
+  margin: 4px;
+  cursor: pointer;
+}
+.col-opt input {
+  position: absolute;
+  opacity: 0;
+}
+.col-sw {
+  display: block;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+}
+.col-opt input:checked + span,
+.col-opt input:focus-visible + span {
+  outline: 2px solid #294b35;
+  outline-offset: 3px;
+}
+textarea {
+  resize: vertical;
+}
+.history {
+  text-align: center;
+  font-size: 13px;
+}
+.history b {
+  display: block;
+  margin-top: 6px;
+}
+#notice {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #234e36;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+  max-width: 90%;
+}

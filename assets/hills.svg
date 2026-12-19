@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 968 220" preserveAspectRatio="none">
+<defs><linearGradient id=sky><stop stop-color="#eff3df"/><stop offset="1" stop-color="#f8ebc9"/></linearGradient><linearGradient id=fade><stop stop-color="#eff3df"/><stop offset=".52" stop-color="#eff3df" stop-opacity="0"/></linearGradient><g id=tree><path fill="#335b45" d="M0 0Q-20 -1 0 -85Q20 -1 0 0"/><path stroke="#274737" stroke-width="2" d="M0 7V-56"/></g><filter id=grain><feTurbulence baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+<rect width="968" height="220" fill="url(#sky)"/><circle fill="#ffca72" cx="736" cy="84" r="48"/>
+<path fill="#c2cf9e" d="M270 166Q459 51 607 104T868 79L968 43V220H270"/>
+<path fill="#9db987" d="M385 197Q567 104 696 122T968 79V220H385"/>
+<path fill="#739b73" d="M353 210Q456 93 651 153T968 123V220H353"/>
+<path fill="#477858" d="M509 220Q702 161 775 135T968 103V220"/>
+<path fill="#b9ca78" d="M275 220Q450 124 617 177T968 192V220"/>
+<path fill="#f7dda2" d="M722 220Q611 184 768 166Q842 157 791 151Q868 156 772 172T789 220"/>
+<use href="#tree" transform="translate(862 153) scale(1.35)"/><use href="#tree" transform="translate(891 154) scale(.91)"/><use href="#tree" transform="translate(828 148) scale(.68)"/><use href="#tree" transform="translate(559 163) scale(.55)"/><use href="#tree" transform="translate(577 168) scale(.7)"/>
+<path fill="#285940" d="M725 220Q832 156 968 137V220M246 220Q379 145 585 220"/>
+<path stroke="#345443" fill="none" stroke-width="2" d="M600 48q8 -1 12 6q4 -9 12 -9M637 33q6 0 9 4q3 -6 8 -6M654 65q5 0 8 4q3 -6 8 -6"/>
+<rect width="968" height="220" fill="url(#fade)"/><rect width="968" height="220" filter="url(#grain)" opacity=".08"/>
+</svg>

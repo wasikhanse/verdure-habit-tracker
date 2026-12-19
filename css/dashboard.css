@@ -1,0 +1,320 @@
+.hero {
+  border-radius: 24px;
+  background: #eef2dc;
+  position: relative;
+  overflow: hidden;
+  padding: 32px 38px;
+}
+.art {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+.hero > div {
+  position: relative;
+}
+h1,
+h2 {
+  font: normal 46px Georgia;
+  margin: 5px 0 19px;
+  letter-spacing: -1.6px;
+}
+h2 {
+  font-size: 30px;
+  margin: 0;
+  letter-spacing: -0.9px;
+}
+.date {
+  font-weight: 550;
+  color: #526d57;
+}
+.ring {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin-right: 13px;
+}
+.ring b {
+  background: #eff3df;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+}
+small {
+  display: block;
+  font-size: 13px;
+  color: #657467;
+  margin-top: 4px;
+}
+.week {
+  margin: 22px 0 32px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.week button {
+  flex: 1;
+  flex-direction: column;
+  color: #727e72;
+  font-size: 13px;
+  gap: 5px;
+}
+.week b {
+  font-size: 18px;
+  color: #283f32;
+}
+.week .active,
+.primary {
+  background: #24573f;
+  color: white;
+}
+.week .active b {
+  color: white;
+}
+.week .arrow {
+  flex: 0;
+  padding: 8px;
+}
+.primary {
+  padding: 12px 19px;
+  border-radius: 24px;
+  font-size: 14px;
+}
+.primary:hover {
+  background: #357452;
+}
+.line {
+  margin-bottom: 16px;
+}
+.row {
+  background: white;
+  border: 1px solid #e4e8de;
+  border-radius: 17px;
+  margin: 10px 0;
+  padding: 15px 20px;
+  gap: 16px;
+  box-shadow: 0 2px 3px #18342203;
+}
+.tile {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  flex: none;
+}
+.tile svg {
+  width: 25px;
+  height: 25px;
+}
+.name {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  display: block;
+  overflow-wrap: anywhere;
+  padding: 4px;
+  font-size: 16px;
+}
+.name small {
+  font-weight: 400;
+}
+.check {
+  border: 2px solid #cbd6ca;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  padding: 0;
+  flex: none;
+}
+.done .check {
+  background: #327152;
+  border-color: #327152;
+  color: white;
+}
+.done .name span {
+  text-decoration: line-through;
+  color: #788479;
+}
+.streak {
+  color: #758074;
+  font-size: 13px;
+  gap: 5px;
+  margin-right: 14px;
+}
+.more {
+  color: #798479;
+}
+.bar {
+  height: 7px;
+  background: #e6ece2;
+  border-radius: 7px;
+  margin-top: 9px;
+}
+.bar div {
+  height: 100%;
+  background: #53825c;
+  border-radius: 7px;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+p {
+  line-height: 1.6;
+}
+footer {
+  text-align: center;
+  color: #788479;
+  font-size: 12px;
+  margin: 30px;
+}
+@media (max-width: 650px) {
+  header > div,
+  main {
+    padding: 0 15px;
+  }
+  header > div {
+    height: 66px;
+  }
+  .logo {
+    font-size: 23px;
+    gap: 3px;
+  }
+  .logo svg {
+    width: 26px;
+  }
+  nav {
+    margin: 0;
+    gap: 0;
+  }
+  nav button {
+    padding: 9px;
+    font-size: 13px;
+  }
+  nav svg,
+  .streak {
+    display: none;
+  }
+  main {
+    margin: 18px auto;
+  }
+  .hero {
+    padding: 23px 18px;
+  }
+  h1 {
+    font-size: 37px;
+  }
+  .date {
+    font-size: 13px;
+  }
+  .hero .flex {
+    font-size: 13px;
+  }
+  .hero small {
+    font-size: 11px;
+  }
+  .ring {
+    margin-right: 8px;
+  }
+  .week {
+    gap: 0;
+    margin: 14px 0 22px;
+  }
+  .week button {
+    padding: 9px 2px;
+    font-size: 11px;
+  }
+  .week .arrow {
+    padding: 4px;
+  }
+  .week b {
+    font-size: 16px;
+  }
+  .row {
+    gap: 8px;
+    padding: 12px 10px;
+  }
+  .tile {
+    width: 40px;
+    height: 40px;
+  }
+  .more {
+    padding: 6px;
+  }
+  .name {
+    font-size: 15px;
+  }
+  h2 {
+    font-size: 26px;
+  }
+  .primary {
+    padding: 10px 14px;
+  }
+  #settings {
+    padding: 7px;
+  }
+}
+.empty,
+.report {
+  padding: 28px 16px;
+  background: white;
+  border: 1px solid #e4e8de;
+  border-radius: 18px;
+  text-align: center;
+  margin-top: 22px;
+}
+.ideas {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.ideas button,
+.report button {
+  background: #edf3e8;
+  border-radius: 24px;
+  font-size: 14px;
+  padding: 12px 16px;
+}
+.report button {
+  margin: auto;
+}
+.report,
+.line {
+  overflow-wrap: anywhere;
+}
+.line {
+  gap: 10px;
+}
+.primary {
+  flex: none;
+}
+h3 {
+  margin: 22px 0 12px;
+}
+@media (max-width: 650px) {
+  .art {
+    width: 100%;
+    right: 0;
+    object-fit: cover;
+    object-position: 78% center;
+    mask-image: linear-gradient(90deg, transparent 40%, black 86%);
+  }
+  .hero .flex > div:last-child {
+    max-width: 142px;
+  }
+  .hero small {
+    font-weight: 600;
+  }
+  .line h2 {
+    font-size: 23px;
+  }
+}
